@@ -1,0 +1,17 @@
+[general]
+name=River Attribute Consistency Checker
+qgisMinimumVersion=3.22
+description=Checks consistency between river line and water polygon attributes using meaningful spatial overlaps.
+version=1.0.3
+author=GeosciCorner-Project
+email=geoscicorner@gmail.com
+about=Compares river name and water-type attributes between line and polygon layers. Checks each meaningful line-polygon overlap, supports multiple intersecting polygons, ignores line portions outside polygons, and creates a complete check layer plus an error-only layer. Includes an automatic final-output filter for clipped segments that connect a polygon boundary to a junction with another source line feature.
+category=Vector
+icon=
+homepage=https://github.com/geoscicorner-project/RiverAttributeConsistencyChecker
+tracker=https://github.com/geoscicorner-project/RiverAttributeConsistencyChecker/issues
+repository=https://github.com/geoscicorner-project/RiverAttributeConsistencyChecker
+tags=river, water, hydrology, attribute, consistency, quality control, vector
+experimental=False
+deprecated=False
+hasProcessingProvider=False
